@@ -50,7 +50,8 @@ The following screenshot shows the execution
 of the Tic-Tac-Toe game, including player turns,
 invalid move handling, and winner detection.
 
-![Tic-Tac-Toe Game Output](output.png)
+
+![Tic-Tac-Toe Output](./output.png)
 
 
 
