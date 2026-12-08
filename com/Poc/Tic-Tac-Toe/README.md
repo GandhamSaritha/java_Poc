@@ -51,7 +51,7 @@ of the Tic-Tac-Toe game, including player turns,
 invalid move handling, and winner detection.
 
 
-![Tic-Tac-Toe Output](./output.png)
+![Tic-Tac-Toe Game Output](./out_Tic-Tac-Toe.png)
 
 
 
